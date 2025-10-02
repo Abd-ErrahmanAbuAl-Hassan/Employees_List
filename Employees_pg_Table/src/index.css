@@ -1,0 +1,52 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.87);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+body {
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+}
+
+#root{
+  width: 100%;
+}
+nav{
+  height: 100px;
+  box-shadow: 0 8px 20px rgba(95, 158, 183, 0.15);
+}
+
+.navbar-nav{
+  flex-direction: row;
+  padding: 0;
+  gap: 25px;
+  font-size: 1.2rem;
+}
+.nav-item a{
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 10px;
+  align-items: center;
+  color: rgba(47, 46, 46, 0.692);
+}
+.container{
+  max-width: 95%;
+}
+main {
+  font-family: "Cairo", sans-serif; 
+  direction: rtl;
+}
+
+.btn{
+  border-radius: 0;
+}
